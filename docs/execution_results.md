@@ -1,4 +1,4 @@
-`reports/results.xml` (JUnit XML). Commit both.
+
 
 | Field | Value                              |
 |-------|------------------------------------|
