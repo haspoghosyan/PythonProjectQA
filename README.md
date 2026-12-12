@@ -13,7 +13,7 @@ pytest
 The tests open Chrome and run all 9 scenarios (about 3–4 minutes).
 Reports are generated in `reports/report.html` and `reports/results.xml`.
 
-### Run the tests and open the report (Windows PowerShell)
+### Run the tests and open the report
 
 ```powershell
 pytest; start reports\report.html
